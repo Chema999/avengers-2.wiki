@@ -1,6 +1,6 @@
 ## [Home](Home)
 
-1. [Información](Contacto)
+1. [Contacto](Contacto)
 
 ## Body
 
