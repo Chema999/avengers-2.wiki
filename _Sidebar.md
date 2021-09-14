@@ -2,6 +2,6 @@
 
 1. [Contacto](Contacto)
 
-## Body
+## [Instalaciones](Instalaciones)
 
 ### Footer
